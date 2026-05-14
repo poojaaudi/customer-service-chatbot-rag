@@ -8,7 +8,7 @@ This notebook-based demo shows:
 - text chunking, vector embeddings, and augmented prompting for accurate support answers
 
 ## Repository name
-`rag-fashion-customer-service-chatbot`
+`customer-service-chatbot-rag`
 
 ## Description
 A LangChain notebook demo for a fashion e-commerce customer support chatbot using vanilla and retrieval-augmented responses.
